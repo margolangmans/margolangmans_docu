@@ -1,0 +1,23 @@
+
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=Noto+Sans+Mono:wght@100..900&display=swap" rel="stylesheet">
+<body>
+ position: fixed;           /* stays in background */
+  top: 50%;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  background-color: #F5A33A; 
+  border-radius: 50%;
+  opacity: 0.4;              /* faint since it's background */
+  z-index: -1;  
+
+
+.amatic { font-family: "Amatic SC", cursive; }
+    /* Voorkom horizontale scroll bij grote letters */
+    html, body { overflow-x: hidden; }
+    /* kleine cursor blink class voor eventuele typewriter usage */
+    .cursor-blink { animation: blink 1s step-end infinite; }
+    @keyframes blink { from, to { opacity: 1 } 50% { opacity: 0 } }
+  
+ </body>
